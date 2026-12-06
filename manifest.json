@@ -1,0 +1,53 @@
+{
+  "archive": "S10_Task1_Optimized_v59.zip",
+  "archive_bytes": 416057172,
+  "archive_sha256": "15be766019a634091f981fddc6f035c3ab9241297c92fb97788ba9dafa53d71d",
+  "model_sha256": "dfa52f3ee526ec4905ecb6684fbc59962d74ff020763aab55e374ac05b2df7b3",
+  "parts": [
+    {
+      "name": "S10_Task1_Optimized_v59.zip.part01",
+      "bytes": 47185920,
+      "sha256": "9faae024b2997a8fb66005f15ba39e0f267939ec4aef7a4e6cee6a9e7cb0c91e"
+    },
+    {
+      "name": "S10_Task1_Optimized_v59.zip.part02",
+      "bytes": 47185920,
+      "sha256": "71ec881b1ba7609217e198fe70dec7369583e8ac85e04e8a7023286de48f9b51"
+    },
+    {
+      "name": "S10_Task1_Optimized_v59.zip.part03",
+      "bytes": 47185920,
+      "sha256": "5b9ef3b07476b606d26596e4ad5f85ae1a131edc779adc43e6b9e8cfb1c7df2f"
+    },
+    {
+      "name": "S10_Task1_Optimized_v59.zip.part04",
+      "bytes": 47185920,
+      "sha256": "f947d6e5fc630bb534d42e24841971af0294b19e94e1d8d04b1d2f4b7b1774b0"
+    },
+    {
+      "name": "S10_Task1_Optimized_v59.zip.part05",
+      "bytes": 47185920,
+      "sha256": "e670966aee79e838ecc51c2806cc6dc96f68c76e4dc6fcbc9f734932b74eab72"
+    },
+    {
+      "name": "S10_Task1_Optimized_v59.zip.part06",
+      "bytes": 47185920,
+      "sha256": "c6f24cf8fca3727236e8217258b6e60ce0498b1bb0314137d373c2d94e80f9a9"
+    },
+    {
+      "name": "S10_Task1_Optimized_v59.zip.part07",
+      "bytes": 47185920,
+      "sha256": "c422208d174d79e23ae91767e31e53713dbe94d87dcc5db7bf7cb139fa35f165"
+    },
+    {
+      "name": "S10_Task1_Optimized_v59.zip.part08",
+      "bytes": 47185920,
+      "sha256": "47c7dadf812e0992f53f00c1dd2ddae641f2df6514128d8cb9b5c6a5df5d8838"
+    },
+    {
+      "name": "S10_Task1_Optimized_v59.zip.part09",
+      "bytes": 38569812,
+      "sha256": "0e511538da350833af81efc1028254fc4897d0334e006ac22e5435bf630e08ee"
+    }
+  ]
+}
