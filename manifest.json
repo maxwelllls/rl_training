@@ -1,0 +1,13 @@
+{
+  "model_sha256": "5a1b90ca26f2fe2375aada66a3bd566ebcb145c5a34d0ae1ba02f164e0adf48b",
+  "files": {
+    "S10_Task1_v179_simulation_submission.zip": {
+      "bytes": 32715883,
+      "sha256": "bd3b7300aa81b56823b4a4ba6c6c0d73ae3e784cef498b600f1fe05b8d5383d0"
+    }
+  },
+  "portable_files": 113,
+  "training_source": "https://github.com/maxwelllls/rl_training/tree/s10-low-speed-bounty-01-v59/experiments/s10_low_speed/continuity_v179",
+  "official_acceptance": false,
+  "excluded": "Peer raw trajectory archive is withheld. Peer review publication is limited to source links, frozen commit hashes, test methodology, aggregate metrics and our review scripts."
+}
